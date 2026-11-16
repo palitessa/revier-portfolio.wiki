@@ -12,4 +12,4 @@
 3. I keep you informed at every stage, showing intermediate results on a test server or via a video.
 4. I will hand over the finished project, help with installation on your hosting/server, and provide a guarantee for bug fixes.
 
-📩 To discuss the project or get more information - @palites1изменено 23:27
+📩 To discuss the project or get more information - @palites
